@@ -1,6 +1,6 @@
 # Skripsi-ASAG
 
-Kode skripsi sistem **Automatic Short Answer Grading (ASAG)** jawaban singkat berbahasa Indonesia menggunakan model **Random Forest** dengan memanfaatkan fitur leksikal dan semanting dengan embedding FastText 300 dimensi.
+Kode skripsi sistem **Automatic Short Answer Grading (ASAG)** jawaban singkat berbahasa Indonesia menggunakan model **Random Forest** dengan memanfaatkan fitur leksikal dan semantik dengan embedding FastText 300 dimensi.
 
 - **Dataset**: 1.351 jawaban siswa, 19 soal esai (IDPSJ), nilai A, B, C, D, dan E
 - **Model**: Random Forest Classifier (8 fitur)
