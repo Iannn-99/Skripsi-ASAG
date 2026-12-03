@@ -15,7 +15,7 @@ preprocessing and extraction.ipynb
     ↓  finalFeatures.csv
 training.ipynb
     ↓  Mendapatkan hasil evaluasi model
-training withiut SMOTE.ipynb (Opsional)
+training without SMOTE.ipynb (Opsional)
 ```
 
 ---
